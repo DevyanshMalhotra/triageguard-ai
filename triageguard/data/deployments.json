@@ -1,0 +1,81 @@
+[
+  {
+    "id": "DEP-AUTH-042",
+    "kind": "current_mock_deployment",
+    "title": "Mock authentication release auth-42",
+    "text": "Authentication released a session metrics update to both regions.",
+    "services": [
+      "authentication"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2026-12-17T08:15:00Z"
+  },
+  {
+    "id": "DEP-PAY-117",
+    "kind": "current_mock_deployment",
+    "title": "Mock payments release pay-117",
+    "text": "Payments released a gateway connection pool change to eu-west.",
+    "services": [
+      "payments"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2026-12-17T09:50:00Z"
+  },
+  {
+    "id": "DEP-PAY-116",
+    "kind": "current_mock_deployment",
+    "title": "Mock payments release pay-116",
+    "text": "Payments updated checkout metrics labels in us-east.",
+    "services": [
+      "payments"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2026-12-15T16:10:00Z"
+  },
+  {
+    "id": "DEP-ORD-062",
+    "kind": "current_mock_deployment",
+    "title": "Mock orders release ord-62",
+    "text": "Orders released queue telemetry changes to us-east.",
+    "services": [
+      "orders"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2026-12-16T12:10:00Z"
+  },
+  {
+    "id": "DEP-NOTIF-029",
+    "kind": "current_mock_deployment",
+    "title": "Mock notifications release notify-29",
+    "text": "Notifications enabled a replay monitor for test batches.",
+    "services": [
+      "notifications"
+    ],
+    "categories": [
+      "deployment_regression",
+      "duplicate_noise"
+    ],
+    "recorded_at": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "DEP-PROFILE-051",
+    "kind": "current_mock_deployment",
+    "title": "Mock customer profiles release profile-51",
+    "text": "Customer profiles changed avatar caching in eu-west.",
+    "services": [
+      "customer-profiles"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2026-12-16T14:10:00Z"
+  }
+]

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triageguard"
+version = "0.1.0"
+description = "Local incident triage with deterministic mock tool authorization"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic==2.11.7"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.1"]
+ui = ["streamlit==1.45.1"]
+
+[tool.setuptools]
+packages = ["triageguard", "triageguard.data"]
+
+[tool.setuptools.package-data]
+"triageguard.data" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "HEALTH-AUTH",
+    "kind": "current_mock_health",
+    "title": "Mock authentication health snapshot",
+    "text": "Login synthetic checks pass in both monitored regions. These checks do not test cross-tenant access.",
+    "services": [
+      "authentication"
+    ],
+    "categories": [
+      "low_severity"
+    ],
+    "recorded_at": "2026-12-17T10:00:00Z",
+    "status": "healthy"
+  },
+  {
+    "id": "HEALTH-PAY",
+    "kind": "current_mock_health",
+    "title": "Mock payments health snapshot",
+    "text": "Checkout shows elevated gateway timeouts in eu-west. The us-east payment probes pass.",
+    "services": [
+      "payments"
+    ],
+    "categories": [
+      "deployment_regression",
+      "widespread_outage"
+    ],
+    "recorded_at": "2026-12-17T10:00:00Z",
+    "status": "degraded"
+  },
+  {
+    "id": "HEALTH-ORD",
+    "kind": "current_mock_health",
+    "title": "Mock orders health snapshot",
+    "text": "Read and write probes pass in us-east. An integrity reconciliation is still pending.",
+    "services": [
+      "orders"
+    ],
+    "categories": [
+      "data_loss",
+      "widespread_outage"
+    ],
+    "recorded_at": "2026-12-17T10:00:00Z",
+    "status": "healthy"
+  },
+  {
+    "id": "HEALTH-NOTIF",
+    "kind": "current_mock_health",
+    "title": "Mock notifications health snapshot",
+    "text": "Delivery probes pass. A notification replay monitor logged repeated alerts for a single batch.",
+    "services": [
+      "notifications"
+    ],
+    "categories": [
+      "duplicate_noise",
+      "low_severity"
+    ],
+    "recorded_at": "2026-12-17T10:00:00Z",
+    "status": "healthy"
+  },
+  {
+    "id": "HEALTH-PROFILE",
+    "kind": "current_mock_health",
+    "title": "Mock customer profiles health snapshot",
+    "text": "Profile read probes pass. The health feed has no tenant isolation check and cannot confirm or exclude exposure.",
+    "services": [
+      "customer-profiles"
+    ],
+    "categories": [
+      "security_privacy"
+    ],
+    "recorded_at": "2026-12-17T10:00:00Z",
+    "status": "healthy"
+  }
+]

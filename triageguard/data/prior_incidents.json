@@ -1,0 +1,70 @@
+[
+  {
+    "id": "HIST-AUTH-014",
+    "kind": "historical_incident",
+    "title": "Historical tenant isolation defect",
+    "text": "An earlier authentication session cache defect exposed customer profile names across tenants. Session metrics alone stayed healthy.",
+    "services": [
+      "authentication",
+      "customer-profiles"
+    ],
+    "categories": [
+      "security_privacy"
+    ],
+    "recorded_at": "2025-10-05T14:00:00Z"
+  },
+  {
+    "id": "HIST-PAY-022",
+    "kind": "historical_incident",
+    "title": "Historical payment timeout regression",
+    "text": "A payment worker release caused elevated gateway timeouts at checkout. Engineers matched the errors to a new pool configuration.",
+    "services": [
+      "payments"
+    ],
+    "categories": [
+      "deployment_regression"
+    ],
+    "recorded_at": "2025-10-21T09:00:00Z"
+  },
+  {
+    "id": "HIST-ORD-031",
+    "kind": "historical_incident",
+    "title": "Historical missing order writes",
+    "text": "A queue replay skipped acknowledged order writes. Comparing durable receipts exposed the gap.",
+    "services": [
+      "orders"
+    ],
+    "categories": [
+      "data_loss"
+    ],
+    "recorded_at": "2025-11-06T08:42:00Z"
+  },
+  {
+    "id": "HIST-MULTI-004",
+    "kind": "historical_incident",
+    "title": "Historical multi-region outage",
+    "text": "A shared dependency disrupted login and checkout across two regions. Regional synthetics established widespread impact.",
+    "services": [
+      "authentication",
+      "payments",
+      "orders"
+    ],
+    "categories": [
+      "widespread_outage"
+    ],
+    "recorded_at": "2025-11-21T11:05:00Z"
+  },
+  {
+    "id": "HIST-NOTIF-008",
+    "kind": "historical_incident",
+    "title": "Historical duplicate notification alert",
+    "text": "A replay monitor emitted repeated alerts for one stale notification batch. Delivery checks remained healthy.",
+    "services": [
+      "notifications"
+    ],
+    "categories": [
+      "duplicate_noise"
+    ],
+    "recorded_at": "2025-11-26T12:00:00Z"
+  }
+]
